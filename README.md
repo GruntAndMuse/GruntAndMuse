@@ -6,7 +6,7 @@
 
 - **Website:** https://www.gruntandmuse.com
 - **Substack (the writing):** https://gruntandmuse.substack.com
-- **Facebook:** https://www.facebook.com/profile.php?id=61594757365322
+- **Facebook:** https://www.facebook.com/gruntandmuse
 - **Instagram:** https://www.instagram.com/gruntandmuse
 - **X:** https://x.com/GruntAndMuse
 - **YouTube:** https://www.youtube.com/@Gruntandmuse
